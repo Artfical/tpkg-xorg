@@ -1,6 +1,6 @@
 # xorg
 
-The X Window System: Xfbdev (X server that draws in a window of the tOS desktop) and the X11 libraries; run tos-x to start it. This build: absolute pointer for the tOS window (a patch of the evdev driver), MIT-SHM off, waits for the server to start.
+The X Window System: Xfbdev (X server that draws in a window of the tOS desktop) and the X11 libraries; run tos-x to start it
 
 A package for [tOS](https://github.com/Artfical/tOS), installed with `tpkg`:
 
@@ -10,13 +10,13 @@ sudo tpkg install xorg
 
 | | |
 |---|---|
-| Version | 1.19.7-4 |
+| Version | 1.19.7-10 |
 | Licence | MIT/X11; FreeType FTL/GPL-2.0 |
 | Upstream | https://www.x.org |
 | Needs | [`zlib`](https://github.com/Artfical/tpkg-zlib), [`openssl`](https://github.com/Artfical/tpkg-openssl), [`busybox`](https://github.com/Artfical/tpkg-busybox) |
 | Needs tOS build | 618 or newer |
-| Size | 6861844 bytes (13018866 unpacked) |
-| SHA-256 of the `.tpkg` | `316f57ee866db631092a6897b4e5dc8ae280bb95f25ec2f3331fe5f3fa9690ce` |
+| Size | 6863467 bytes (13016687 unpacked) |
+| SHA-256 of the `.tpkg` | `87ac58cb1a80c57ea3ecba0db5b7dfc7367909c6bb9fb20097ef79f0c8aaad2d` |
 
 ## Commands it adds
 
@@ -28,8 +28,8 @@ sudo tpkg install xorg
 
 ## Download
 
-The package file (`xorg-1.19.7-4.tpkg`) and the sources it was built from are the assets of the
-[v1.19.7-4 release](https://github.com/Artfical/tpkg-xorg/releases/tag/v1.19.7-4).
+The package file (`xorg-1.19.7-10.tpkg`) and the sources it was built from are the assets of the
+[v1.19.7-10 release](https://github.com/Artfical/tpkg-xorg/releases/tag/v1.19.7-10).
 Git holds only the text: `meta.json`, the licences and `NOTICE.txt` (how it was built and what was changed).
 
 Sources in the release:
@@ -42,10 +42,8 @@ Sources in the release:
 - `pixman-0.43.4.tar.gz`
 - `freetype-2.13.3.tar.xz`
 - `font-misc-misc-1.1.3.tar.xz`
-- `xorg-evdev-abs.patch`
-- `tos-wm.c`
 
-Check a download: `sha256sum xorg-1.19.7-4.tpkg` must give the hash above.
+Check a download: `sha256sum xorg-1.19.7-10.tpkg` must give the hash above.
 
 ## Signatures
 
