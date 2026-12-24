@@ -10,13 +10,13 @@ sudo tpkg install xorg
 
 | | |
 |---|---|
-| Version | 1.19.7-10 |
+| Version | 1.19.7-11 |
 | Licence | MIT/X11; FreeType FTL/GPL-2.0 |
 | Upstream | https://www.x.org |
 | Needs | [`zlib`](https://github.com/Artfical/tpkg-zlib), [`openssl`](https://github.com/Artfical/tpkg-openssl), [`busybox`](https://github.com/Artfical/tpkg-busybox) |
 | Needs tOS build | 618 or newer |
-| Size | 6863467 bytes (13016687 unpacked) |
-| SHA-256 of the `.tpkg` | `87ac58cb1a80c57ea3ecba0db5b7dfc7367909c6bb9fb20097ef79f0c8aaad2d` |
+| Size | 6863830 bytes (13016687 unpacked) |
+| SHA-256 of the `.tpkg` | `bb2bb2fc17948dcd1c1222024e6f25fdbff382139ea9eaaad46c2001ffd285a3` |
 
 ## Commands it adds
 
@@ -28,8 +28,8 @@ sudo tpkg install xorg
 
 ## Download
 
-The package file (`xorg-1.19.7-10.tpkg`) and the sources it was built from are the assets of the
-[v1.19.7-10 release](https://github.com/Artfical/tpkg-xorg/releases/tag/v1.19.7-10).
+The package file (`xorg-1.19.7-11.tpkg`) and the sources it was built from are the assets of the
+[v1.19.7-11 release](https://github.com/Artfical/tpkg-xorg/releases/tag/v1.19.7-11).
 Git holds only the text: `meta.json`, the licences and `NOTICE.txt` (how it was built and what was changed).
 
 Sources in the release:
@@ -43,7 +43,7 @@ Sources in the release:
 - `freetype-2.13.3.tar.xz`
 - `font-misc-misc-1.1.3.tar.xz`
 
-Check a download: `sha256sum xorg-1.19.7-10.tpkg` must give the hash above.
+Check a download: `sha256sum xorg-1.19.7-11.tpkg` must give the hash above.
 
 ## Signatures
 
