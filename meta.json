@@ -1,6 +1,6 @@
 {
  "name": "xorg",
- "version": "1.19.7-11",
+ "version": "1.19.7-12",
  "license": "MIT/X11; FreeType FTL/GPL-2.0",
  "homepage": "https://www.x.org",
  "licenses": [
@@ -19,9 +19,9 @@
   "font-misc-misc-1.1.3.tar.xz"
  ],
  "desc": "The X Window System: Xfbdev (X server that draws in a window of the tOS desktop) and the X11 libraries; run tos-x to start it",
- "file": "xorg-1.19.7-11.tpkg",
- "size": 6863830,
- "sha256": "bb2bb2fc17948dcd1c1222024e6f25fdbff382139ea9eaaad46c2001ffd285a3",
+ "file": "xorg-1.19.7-12.tpkg",
+ "size": 6863968,
+ "sha256": "bbb299f89c7a0292fff7bb5902800dbebc03f02a18fdf8dd93550487bd74ffe2",
  "unpacked": 13016687,
  "min_build": 618,
  "depends": [
